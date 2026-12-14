@@ -1,0 +1,23 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.BylynnyMurom" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/murom_primary</item>
+        <item name="colorOnPrimary">@color/murom_on_primary</item>
+        <item name="colorPrimaryContainer">@color/murom_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/murom_on_primary_container</item>
+
+        <item name="colorSecondary">@color/murom_secondary</item>
+        <item name="colorOnSecondary">@color/murom_on_secondary</item>
+        <item name="colorSecondaryContainer">@color/murom_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/murom_on_secondary_container</item>
+
+        <item name="android:colorBackground">@color/murom_background</item>
+        <item name="colorSurface">@color/murom_surface</item>
+        <item name="colorSurfaceVariant">@color/murom_surface_variant</item>
+        <item name="colorOnSurface">@color/murom_on_surface</item>
+        <item name="colorOnSurfaceVariant">@color/murom_on_surface_variant</item>
+        <item name="colorOutlineVariant">@color/murom_outline_variant</item>
+    </style>
+
+    <style name="Theme.BylynnyMurom" parent="Base.Theme.BylynnyMurom" />
+</resources>
